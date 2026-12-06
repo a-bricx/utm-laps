@@ -1,0 +1,17 @@
+
+# Configuraciones privadas
+.env
+config.local.php
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Copias de seguridad
+backup/
+backups/
+
+# Archivos de Windows
+Thumbs.db
+.DS_Store
