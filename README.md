@@ -1,6 +1,6 @@
 # SGPEC – simulador (PHP + MySQL local)
 1. XAMPP: inicia Apache y MySQL.
-2. Copia esta carpeta (sgpec) a C:\xampp\htdocs\
+2. Crea una carpeta llamada "sgpec" a C:\xampp\htdocs\
 3. phpMyAdmin: importa prestamo_utm.sql (si aún no existe la BD).
 4. Abre http://localhost/sgpec/instalar.php (una sola vez): corrige la BD y crea datos demo.
 5. Entra a http://localhost/sgpec/login.php  →  carlos.gomez@utm.edu / 123456
